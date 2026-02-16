@@ -1,0 +1,26 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    margin: 0;
+    background-color: #1a1a1a;
+}
+#date {
+    font-size: 2rem;
+    font-weight: 900;
+    padding: 10px 20px;
+    color: white;
+}
+#clock {
+    font-size: 6rem;
+    font-weight: 900;
+    padding: 25px 30px;
+    border-radius: 10px;
+    border: 5px solid #8fa081;
+    color: rgb(60, 255, 0);
+    background-color: black;
+    max-width: 400px;
+    width: 90%;
+}
